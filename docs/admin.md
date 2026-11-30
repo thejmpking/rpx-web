@@ -4,7 +4,7 @@ The editor is available at **/admin** on the same domain as the website. It requ
 
 ## Set up local access
 
-1. Add a unique password of at least 16 characters as ADMIN_PASSWORD in the project's .env file. Keep the SMTP settings already in that file.
+1. Add a unique password of at least 12 characters as ADMIN_PASSWORD in the project's .env file. Keep the SMTP settings already in that file.
 2. Run the following commands from the project directory.
 
    ~~~powershell

@@ -5,6 +5,7 @@ import defaults from './src/content-defaults.json' with { type: 'json' }
 
 const MAX_BODY = 2 * 1024 * 1024
 const SESSION_AGE = 8 * 60 * 60
+const MIN_PASSWORD_LENGTH = 12
 const COOKIE = 'royal_apex_admin'
 const ART = new Set(defaults.categories.map(item => item.type))
 const ICONS = new Set(defaults.capabilities.map(item => item.icon))
@@ -145,7 +146,7 @@ async function readJson(req, max = MAX_BODY) {
 export async function createContentServer(json) {
   const file = path.resolve(process.env.CONTENT_FILE || 'data/site-content.json')
   const password = process.env.ADMIN_PASSWORD || ''
-  const passwordHash = password.length >= 16 ? sha(password) : null
+  const passwordHash = password.length >= MIN_PASSWORD_LENGTH ? sha(password) : null
   const sessions = new Map()
   let failedLogins = []
   let published = {revision: 'initial', content: defaults}
@@ -191,7 +192,7 @@ export async function createContentServer(json) {
     const sessionRoute = route === '/api/admin/session'
     const publishing = route === '/api/admin/content' && method === 'PUT'
     if (!sessionRoute && !publishing) return json(res, 404, {error: 'Not found.'})
-    if (!passwordHash) return json(res, 503, {error: 'Set ADMIN_PASSWORD to at least 16 characters on the server, then restart it.'})
+    if (!passwordHash) return json(res, 503, {error: 'Set ADMIN_PASSWORD to at least ' + MIN_PASSWORD_LENGTH + ' characters on the server, then restart it.'})
     if (method !== 'GET' && (req.headers['x-content-editor'] !== 'royal-apex' || req.headers['sec-fetch-site'] === 'cross-site')) {
       return json(res, 403, {error: 'This request must come from the content editor.'})
     }
