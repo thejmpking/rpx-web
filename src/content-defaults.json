@@ -1,0 +1,899 @@
+{
+  "media": {
+    "logo": "/royalapex-web.png",
+    "logoAlt": "Royal Apex Building Materials Trading LLC",
+    "favicon": "/favicon.svg",
+    "hero": "",
+    "heroAlt": ""
+  },
+  "contact": {
+    "whatsapp": "971552221642",
+    "sales": "+97143472047",
+    "care": "+971522116716",
+    "purchase": "+971589339660",
+    "accounts": "+971565118590",
+    "delivery": "+971589339229",
+    "shop": "https://www.binacart.com",
+    "emails": [
+      "info@royalapexuae.com",
+      "royalapexdubai@gmail.com"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al+Quoz+Industrial+Area+3+Dubai",
+    "mapEmbed": "https://maps.google.com/maps?q=Al%20Quoz%20Industrial%20Area%203%20Dubai&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  },
+  "seo": {
+    "titles": {
+      "home": "Royal Apex — Building Materials, Tools & HVAC, Dubai",
+      "products": "Products — Royal Apex Building Materials, Dubai",
+      "about": "Why Royal Apex — 13+ Years in the UAE",
+      "expertise": "Our Expertise — Sourcing, Compliance & Support | Royal Apex",
+      "contact": "Contact — Royal Apex, Al Quoz Dubai"
+    },
+    "description": "Royal Apex Building Materials Trading LLC supplies hardware, power and hand tools, fasteners, cement, gypsum board, hollow blocks, measuring tools, HVAC items and paints across Dubai and the UAE. 40,000+ items across 4,000+ product varieties, world-class brands and a million satisfied customers, backed by 13+ years of UAE market expertise."
+  },
+  "pages": {
+    "products": {
+      "crumb": "Products",
+      "eyebrow": "THE FULL RANGE / 40,000+ ITEMS",
+      "heading": "Everything for the build.",
+      "emphasis": "In one catalog.",
+      "sub": "Nine core categories, from cement and blocks to power tools, fasteners, HVAC and paints. Representative items are shown here; full specifications and stock are confirmed on enquiry.",
+      "meta": [
+        "40,000+ items",
+        "4,000+ varieties",
+        "UAE-wide supply"
+      ]
+    },
+    "about": {
+      "crumb": "Why Royal Apex",
+      "eyebrow": "WHY ROYAL APEX / 13+ YEARS IN THE UAE",
+      "heading": "Built on supply.",
+      "emphasis": "Proven by trust.",
+      "sub": "A Dubai-based trading partner with the range, stock and follow-through to keep projects moving.",
+      "meta": [
+        "13+ years in the UAE",
+        "1M+ satisfied customers",
+        "World-class brands"
+      ]
+    },
+    "expertise": {
+      "crumb": "Our expertise",
+      "eyebrow": "OUR EXPERTISE / BEYOND THE SHELF",
+      "heading": "More than a supplier.",
+      "emphasis": "A project partner.",
+      "sub": "Sourcing, specification and after-sales support for contractors, fit-out teams and facilities managers across the UAE.",
+      "meta": [
+        "Sourcing",
+        "Compliance",
+        "Technical support"
+      ]
+    },
+    "contact": {
+      "crumb": "Contact",
+      "eyebrow": "CONTACT / AL QUOZ, DUBAI",
+      "heading": "Talk to the team",
+      "emphasis": "behind the supply.",
+      "sub": "Tell us what you are building and what you need. We will come back with availability, specifications and lead times.",
+      "meta": [
+        "Al Quoz, Dubai",
+        "UAE-wide delivery",
+        "Trade & project enquiries"
+      ]
+    }
+  },
+  "copy": {
+    "dialogs": {
+      "choose-an-action": "Choose an action",
+      "call-now": "Call Now",
+      "shop-online": "Shop Online",
+      "get-callback": "Get Callback",
+      "or": "Or",
+      "message-on-whatsapp": "message on WhatsApp",
+      "directly": "directly",
+      "view-quote": "View quote",
+      "close-product-details": "Close product details",
+      "illustrative-specifications-confirm-exact-requirements-and-product": "Illustrative specifications. Confirm exact requirements and product compliance before purchase.",
+      "pdf-specification": "PDF specification",
+      "specification-heading": "Royal Apex | Product specification",
+      "specification-note": "Illustrative catalog. Confirm availability and compliance with our team.",
+      "add-to-quote": "Add to quote",
+      "added-item-notice": "{item} added to your quote",
+      "callback-note": "Callback request"
+    },
+    "navigation": {
+      "your-vision-our-foundation": "YOUR VISION. OUR FOUNDATION.",
+      "based-in-dubai-supplying-across-the-uae": "Based in Dubai. Supplying across the UAE.",
+      "main-navigation": "Main navigation",
+      "lets-build-together": "Let’s build together",
+      "home": "Home",
+      "close-navigation": "Close navigation",
+      "open-navigation": "Open navigation"
+    },
+    "directory": {
+      "direct-lines": "DIRECT LINES",
+      "talk-to-the-right-desk": "Talk to the right desk.",
+      "call-the-team-directly-or-send-a": "Call the team directly, or send a message and we’ll route it to the right department.",
+      "sales": "Sales",
+      "customer-care": "Customer care",
+      "whatsapp": "WhatsApp",
+      "purchase": "Purchase",
+      "accounts": "Accounts",
+      "delivery": "Delivery",
+      "email": "Email",
+      "shop-online-at-binacart-com": "Shop online at"
+    },
+    "home": {
+      "40-000-items-4-000-varieties-supplied": "40,000+ ITEMS · 4,000+ VARIETIES · SUPPLIED WITH CERTAINTY.",
+      "everything": "Everything",
+      "your-build": "your build",
+      "needs": "needs.",
+      "one": "One",
+      "trusted-source": "trusted source.",
+      "dubai-based-supplier-of-hardware-power-hand": "Dubai-based supplier of hardware, power & hand tools,",
+      "fasteners-cement-gypsum-blocks-hvac-and-paints": "fasteners, cement, gypsum, blocks, HVAC and paints —",
+      "a-40-000-item-range-across-4": "a 40,000+ item range across 4,000+ product varieties.",
+      "explore-digital-catalog": "Explore digital catalog",
+      "request-a-quote": "Request a quote",
+      "world-class-brands": "World-class brands.",
+      "a-million-satisfied-customers": "A million satisfied customers.",
+      "partnerships-that-last": "Partnerships that last.",
+      "stocked-specified-delivered": "STOCKED, SPECIFIED, DELIVERED",
+      "assembling-your-vision": "Assembling your vision",
+      "trade-grade-products": "Trade-grade products",
+      "sourced-for-the-job-at-hand": "Sourced for the job at hand",
+      "quality-without-compromise": "Quality. Without compromise.",
+      "built-to-meet-your-standards": "Built to meet your standards",
+      "ra-trade-supply-series-001": "RA / TRADE SUPPLY SERIES 001",
+      "move-to-explore": "MOVE TO EXPLORE",
+      "scroll-to-discover": "SCROLL TO DISCOVER",
+      "supplying-ambition-delivering-possibility": "SUPPLYING AMBITION. DELIVERING POSSIBILITY.",
+      "25-1384-n-55-2356-e": "25.1384° N · 55.2356° E",
+      "steel-scene-label": "Interactive floating steel beam assembly"
+    },
+    "metrics": {
+      "royal-apex-at-a-glance": "Royal Apex at a glance",
+      "the-standard": "THE STANDARD",
+      "is-royal-apex": "IS ROYAL APEX."
+    },
+    "about": {
+      "thirteen-years-of-supply": "THIRTEEN YEARS OF SUPPLY",
+      "range-is-the-start": "Range is the start.",
+      "reliability-is-the-difference": "Reliability is the difference.",
+      "royal-apex-has-grown-with-the-uaes": "Royal Apex has grown with the UAE’s construction and fit-out market by keeping the practical items moving — the hardware, tools, fasteners and materials that keep a site working.",
+      "today-that-means-40-000-items-and": "Today that means 40,000+ items and 4,000+ product varieties, backed by a team that knows the difference between a near match and the right specification.",
+      "talk-to-our-team": "Talk to our team",
+      "40-000-items": "40,000+ items",
+      "across-tools-hardware-building-materials-and-hvac": "Across tools, hardware, building materials and HVAC.",
+      "4-000-varieties": "4,000+ varieties",
+      "specified-sourced-and-stocked-around-real-project": "Specified, sourced and stocked around real project demand.",
+      "a-million-customers": "A million customers",
+      "contractors-fit-out-teams-and-facilities-managers": "Contractors, fit-out teams and facilities managers across the Emirates.",
+      "13-years-in-the-uae": "13+ years in the UAE",
+      "experience-that-shortens-the-path-from-enquiry": "Experience that shortens the path from enquiry to site."
+    },
+    "categories": {
+      "40-000-items-one-source": "40,000+ ITEMS. ONE SOURCE.",
+      "every-great-build": "Every great build.",
+      "starts-here": "Starts here.",
+      "from-cement-and-blocks-to-tools-and": "From cement and blocks to tools and thermostats.",
+      "everything-your-project-needs-in-one-place": "Everything your project needs, in one place.",
+      "explore-all-products": "Explore all products",
+      "one-trusted-source-40-000-items": "One trusted source. 40,000+ items.",
+      "cant-find-what-you-need-lets-source": "Can’t find what you need? Let’s source it."
+    },
+    "brands": {
+      "world-class-brand-landscape": "World-class brand landscape",
+      "world-class-brands-specified-with-confidence": "WORLD-CLASS BRANDS. SPECIFIED WITH CONFIDENCE.",
+      "bosch": "BOSCH",
+      "makita": "Makita",
+      "dewalt": "DEWALT",
+      "3m": "3M",
+      "stanley": "STANLEY",
+      "hilti": "HILTI",
+      "schneider": "Schneider",
+      "electric": "Electric",
+      "illustrative-brand-selection-brand-availability-and-authorised": "Illustrative brand selection. Brand availability and authorised supply status to be confirmed."
+    },
+    "advantages": {
+      "the-royal-apex-advantage": "THE ROYAL APEX ADVANTAGE",
+      "built-around": "Built around",
+      "your-ambition": "your ambition.",
+      "supply-is-just-the-beginning": "Supply is just the beginning.",
+      "its-how-we-deliver-that-makes-the": "It’s how we deliver that makes the difference.",
+      "your-timeline": "Your timeline.",
+      "our-priority": "Our priority.",
+      "express-delivery-across-the-uae": "Express delivery across the UAE.",
+      "from-our-warehouse-to-your-worksite": "From our warehouse to your worksite.",
+      "abu-dhabi": "ABU DHABI",
+      "dubai": "DUBAI",
+      "sharjah": "SHARJAH",
+      "fujairah": "FUJAIRAH",
+      "connecting-your-next-build": "CONNECTING YOUR NEXT BUILD",
+      "quality": "QUALITY",
+      "by-design": "BY DESIGN",
+      "no-shortcuts": "No shortcuts.",
+      "just-standards": "Just standards.",
+      "quality-focused-sourcing-product-compliance-documentation-available": "Quality-focused sourcing. Product compliance documentation available on request.",
+      "specified-to-your-project": "SPECIFIED TO YOUR PROJECT",
+      "big-projects": "Big projects.",
+      "smarter-procurement": "Smarter procurement.",
+      "wholesale-sourcing-scaled-around-your-needs": "Wholesale sourcing, scaled around your needs.",
+      "explore-your-order-size": "Explore your order size",
+      "units": "units",
+      "bulk-order-quantity": "Bulk order quantity",
+      "50-units": "50 units",
+      "1-000-units": "1,000 units",
+      "volume-pricing-tailored-to-your-order": "Volume pricing tailored to your order.",
+      "get-my-volume-quote": "Get my volume quote",
+      "real-people": "Real people.",
+      "ready-to-help": "Ready to help.",
+      "send-your-requirements-any-time": "Send your requirements any time.",
+      "our-team-will-follow-up-with-the": "Our team will follow up with the details.",
+      "start-a-conversation": "Start a conversation"
+    },
+    "expertise": {
+      "what-we-do-beyond-supply": "WHAT WE DO BEYOND SUPPLY",
+      "support-at-every-stage": "Support at every stage.",
+      "from-enquiry-to-site": "From enquiry to site.",
+      "sourcing-is-only-useful-when-it-is": "Sourcing is only useful when it is specified correctly, delivered on time and backed after the sale."
+    },
+    "products": {
+      "trade-grade-site-ready": "TRADE-GRADE, SITE-READY",
+      "made-for-the-job": "Made for the job.",
+      "ready-for-your-project": "Ready for your project.",
+      "build-your-procurement-list": "Build your procurement list",
+      "filter-products": "Filter products",
+      "representative-products-from-our-40-000-item": "Representative products from our 40,000+ item range. Final specifications, availability and certification are confirmed with your quotation.",
+      "all-products": "All products",
+      "added-to-quote": "Added to quote",
+      "add-to-rfq": "Add to RFQ"
+    },
+    "contact": {
+      "lets-build-something-that-lasts": "LET’S BUILD SOMETHING THAT LASTS",
+      "your-next-project": "Your next project.",
+      "our-next-commitment": "Our next commitment.",
+      "tell-us-what-youre-building": "Tell us what you’re building.",
+      "well-help-you-find-what-it-takes": "We’ll help you find what it takes.",
+      "rooted-in-dubai-ready-for-the-uae": "Rooted in Dubai. Ready for the UAE.",
+      "al-quoz-industrial-area-03-dubai-uae": "Al Quoz Industrial Area 03, Dubai, UAE",
+      "find-the-area": "Find the area",
+      "shop-online": "Shop online",
+      "explore-our-location": "Explore our location",
+      "al-quoz-industrial-area-3-map": "Al Quoz Industrial Area 3 map"
+    },
+    "quote": {
+      "your-project-starts-here": "YOUR PROJECT STARTS HERE",
+      "first-a-little-about-you": "First, a little about you.",
+      "lets-put-a-name-to-your-next": "Let’s put a name to your next great build.",
+      "your-name": "Your name",
+      "e-g-ahmed-hassan": "e.g. Ahmed Hassan",
+      "company-name": "Company name",
+      "your-organisation": "Your organisation",
+      "work-email": "Work email",
+      "you-company-com": "you@company.com",
+      "whats-on-your-build-list": "What’s on your build list?",
+      "share-the-essentials-well-take-it-from": "Share the essentials. We’ll take it from here.",
+      "product-category": "Product category",
+      "quantity-requirement": "Quantity / requirement",
+      "e-g-250-units-or-your-project": "e.g. 250 units or your project scope",
+      "project-notes": "Project notes",
+      "optional": "(optional)",
+      "sizes-delivery-location-project-timelines": "Sizes, delivery location, project timelines…",
+      "back": "Back",
+      "contact": "Contact",
+      "email": "Email",
+      "category": "Category",
+      "quantity": "Quantity",
+      "selected-items": "Selected items",
+      "edit": "Edit",
+      "request-sent": "Request sent",
+      "send-request": "Send request",
+      "or": "Or",
+      "email-it-yourself": "email it yourself",
+      "or-2": "or",
+      "download-the-request": "download the request",
+      "your-details-are-sent-only-when-you": "Your details are sent only when you press Send request.",
+      "general-category": "Multiple categories / general enquiry",
+      "continue-step": "Let’s talk materials",
+      "review-request": "Review request",
+      "sent-heading": "Your request has been sent.",
+      "ready-heading": "Your request is ready.",
+      "review-heading": "Ready to make it happen?",
+      "ready-message": "Your request is ready to share. Send it from your email app or attach the downloaded file.",
+      "review-message": "Review your details, then send a request to our sales team.",
+      "general-enquiry": "General enquiry",
+      "sending": "Sending…",
+      "send-error": "We could not send your request right now.",
+      "sent-message": "We’ve emailed your request to our team. We’ll reply to {email}."
+    },
+    "pageActions": {
+      "need-a-price-or-a-specification": "Need a price or a specification?",
+      "send-your-requirement-and-well-confirm-availability": "Send your requirement and we’ll confirm availability, lead time and the right product.",
+      "request-a-quote": "Request a quote",
+      "browse-the-catalog": "Browse the catalog"
+    },
+    "footer": {
+      "materials-tools-and-systems": "Materials, tools and systems.",
+      "supplied-with-certainty": "Supplied with certainty.",
+      "back-to-top": "BACK TO TOP",
+      "royal-apex-building-materials-trading-llc": "Royal Apex Building Materials Trading LLC.",
+      "dubai-uae": "Dubai, UAE"
+    },
+    "support": {
+      "how-can-we-help": "How can we help?",
+      "royal-apex-support": "Royal Apex support",
+      "whatsapp": "WhatsApp",
+      "call-sales": "Call sales",
+      "customer-care": "Customer care",
+      "purchase": "Purchase",
+      "accounts": "Accounts",
+      "delivery": "Delivery",
+      "technical-support": "Technical support",
+      "shop-online": "Shop online",
+      "get-direction": "Get direction",
+      "report-an-issue": "Report an issue",
+      "close-contact-menu": "Close contact menu",
+      "open-contact-menu": "Open contact menu",
+      "whatsapp-message": "Hello Royal Apex, I would like to enquire about..."
+    }
+  },
+  "metrics": [
+    {
+      "number": "40,000",
+      "suffix": "+",
+      "label": "Items across tools, materials and HVAC."
+    },
+    {
+      "number": "4,000",
+      "suffix": "+",
+      "label": "Product varieties, sourced and stocked."
+    },
+    {
+      "number": "13",
+      "suffix": "+",
+      "label": "Years of expertise in the UAE market."
+    }
+  ],
+  "categories": [
+    {
+      "name": "Hardware & fittings",
+      "sub": "Hinges, locks, brackets and builders’ hardware",
+      "count": "01",
+      "type": "hardware",
+      "filter": "Hardware",
+      "tag": "EVERYDAY HARDWARE, IN STOCK",
+      "image": "",
+      "id": "hardware"
+    },
+    {
+      "name": "Power tools",
+      "sub": "Cordless, corded and site-ready performance",
+      "count": "02",
+      "type": "tools",
+      "filter": "Power tools",
+      "tag": "MADE FOR THE TRADE",
+      "image": "",
+      "id": "tools"
+    },
+    {
+      "name": "Hand tools",
+      "sub": "Spanners, hammers and everyday essentials",
+      "count": "03",
+      "type": "hand",
+      "filter": "Hand tools",
+      "tag": "TOOLS THAT WORK HARD",
+      "image": "",
+      "id": "hand"
+    },
+    {
+      "name": "Fasteners & fixings",
+      "sub": "Anchors, bolts and screws that hold it all",
+      "count": "04",
+      "type": "fasteners",
+      "filter": "Fasteners",
+      "tag": "CONNECTIONS THAT LAST",
+      "image": "",
+      "id": "fasteners"
+    },
+    {
+      "name": "Cement & aggregates",
+      "sub": "Cement, sand and aggregate essentials",
+      "count": "05",
+      "type": "cement",
+      "filter": "Cement",
+      "tag": "BULK CEMENT, READY TO GO",
+      "image": "",
+      "id": "cement"
+    },
+    {
+      "name": "Gypsum & blocks",
+      "sub": "Plasterboard, hollow blocks and partitions",
+      "count": "06",
+      "type": "boards",
+      "filter": "Gypsum & blocks",
+      "tag": "WALLS, PARTITIONS, CEILINGS",
+      "image": "",
+      "id": "boards"
+    },
+    {
+      "name": "Measuring & layout",
+      "sub": "Levels, lasers and precision you can trust",
+      "count": "07",
+      "type": "measuring",
+      "filter": "Measuring",
+      "tag": "MEASURE TWICE. BUILD ONCE.",
+      "image": "",
+      "id": "measuring"
+    },
+    {
+      "name": "HVAC & thermostats",
+      "sub": "Controls, components and climate essentials",
+      "count": "08",
+      "type": "hvac",
+      "filter": "HVAC",
+      "tag": "COMFORT, CONTROLLED",
+      "image": "",
+      "id": "hvac"
+    },
+    {
+      "name": "Paints & coatings",
+      "sub": "Emulsions, primers and finishing tools",
+      "count": "09",
+      "type": "paints",
+      "filter": "Paints",
+      "tag": "FINISH STRONG",
+      "image": "",
+      "id": "paints"
+    }
+  ],
+  "products": [
+    {
+      "id": "RA-101",
+      "name": "Portland cement 50 kg",
+      "category": "cement",
+      "type": "cement",
+      "detail": "General-purpose OPC for concrete, mortar and screeds.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Grade",
+          "value": "OPC 42.5 N"
+        },
+        {
+          "name": "Packaging",
+          "value": "50 kg bag"
+        },
+        {
+          "name": "Standard",
+          "value": "EN 197-1"
+        },
+        {
+          "name": "Use",
+          "value": "Concrete, mortar, screeds"
+        }
+      ]
+    },
+    {
+      "id": "RA-102",
+      "name": "Sulphate-resisting cement 50 kg",
+      "category": "cement",
+      "type": "cement",
+      "detail": "SRC cement for foundations and sulphate-rich ground.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Grade",
+          "value": "SRC 42.5 N"
+        },
+        {
+          "name": "Packaging",
+          "value": "50 kg bag"
+        },
+        {
+          "name": "Standard",
+          "value": "EN 197-1"
+        },
+        {
+          "name": "Use",
+          "value": "Foundations, marine exposure"
+        }
+      ]
+    },
+    {
+      "id": "RA-201",
+      "name": "Gypsum plasterboard 12.5 mm",
+      "category": "boards",
+      "type": "boards",
+      "detail": "Tapered-edge boards for partitions and ceilings.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Thickness",
+          "value": "12.5 mm"
+        },
+        {
+          "name": "Size",
+          "value": "1200 × 2400 mm"
+        },
+        {
+          "name": "Edge",
+          "value": "Tapered"
+        },
+        {
+          "name": "Use",
+          "value": "Partitions and ceilings"
+        }
+      ]
+    },
+    {
+      "id": "RA-202",
+      "name": "Hollow concrete block 200 mm",
+      "category": "boards",
+      "type": "boards",
+      "detail": "Load-bearing hollow blocks for walls and partitions.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Size",
+          "value": "200 × 200 × 400 mm"
+        },
+        {
+          "name": "Strength",
+          "value": "7 N/mm²"
+        },
+        {
+          "name": "Finish",
+          "value": "Fair-faced"
+        },
+        {
+          "name": "Use",
+          "value": "Internal and external walls"
+        }
+      ]
+    },
+    {
+      "id": "RA-301",
+      "name": "Cordless drill driver 18 V",
+      "category": "tools",
+      "type": "tools",
+      "detail": "Brushless drill driver for installation and assembly work.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Voltage",
+          "value": "18 V"
+        },
+        {
+          "name": "Chuck",
+          "value": "13 mm keyless"
+        },
+        {
+          "name": "Torque",
+          "value": "60 Nm"
+        },
+        {
+          "name": "Battery",
+          "value": "2 × 4.0 Ah"
+        }
+      ]
+    },
+    {
+      "id": "RA-302",
+      "name": "SDS-plus rotary hammer",
+      "category": "tools",
+      "type": "tools",
+      "detail": "Three-mode hammer for concrete drilling and light chiselling.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Input",
+          "value": "800 W"
+        },
+        {
+          "name": "Impact energy",
+          "value": "2.7 J"
+        },
+        {
+          "name": "Modes",
+          "value": "Drill / hammer / chisel"
+        },
+        {
+          "name": "Chuck",
+          "value": "SDS-plus"
+        }
+      ]
+    },
+    {
+      "id": "RA-401",
+      "name": "Combination spanner set",
+      "category": "hand",
+      "type": "hand",
+      "detail": "Chrome vanadium spanners in a roll-up wallet.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Range",
+          "value": "8–24 mm"
+        },
+        {
+          "name": "Pieces",
+          "value": "12"
+        },
+        {
+          "name": "Material",
+          "value": "Chrome vanadium steel"
+        },
+        {
+          "name": "Standard",
+          "value": "DIN 3113"
+        }
+      ]
+    },
+    {
+      "id": "RA-402",
+      "name": "Claw hammer 16 oz",
+      "category": "hand",
+      "type": "hand",
+      "detail": "Forged steel head with a shock-absorbing handle.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Weight",
+          "value": "16 oz"
+        },
+        {
+          "name": "Head",
+          "value": "Forged carbon steel"
+        },
+        {
+          "name": "Handle",
+          "value": "Fibreglass"
+        },
+        {
+          "name": "Use",
+          "value": "Fixing and striking"
+        }
+      ]
+    },
+    {
+      "id": "RA-501",
+      "name": "Hex bolt & nut set M12",
+      "category": "fasteners",
+      "type": "fasteners",
+      "detail": "Zinc-plated structural bolts with matching nuts.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Size",
+          "value": "M12"
+        },
+        {
+          "name": "Grade",
+          "value": "8.8"
+        },
+        {
+          "name": "Finish",
+          "value": "Zinc plated"
+        },
+        {
+          "name": "Pack",
+          "value": "100 pieces"
+        }
+      ]
+    },
+    {
+      "id": "RA-502",
+      "name": "Self-drilling screw pack",
+      "category": "fasteners",
+      "type": "fasteners",
+      "detail": "Hex-head self-drilling screws for metal and cladding.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Size",
+          "value": "12 × 55 mm"
+        },
+        {
+          "name": "Drive",
+          "value": "Hex head"
+        },
+        {
+          "name": "Coating",
+          "value": "Zinc plated"
+        },
+        {
+          "name": "Pack",
+          "value": "500 pieces"
+        }
+      ]
+    },
+    {
+      "id": "RA-601",
+      "name": "Stainless steel butt hinge",
+      "category": "hardware",
+      "type": "hardware",
+      "detail": "Grade 304 hinges for doors and heavy joinery.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Size",
+          "value": "100 × 75 mm"
+        },
+        {
+          "name": "Material",
+          "value": "Stainless steel 304"
+        },
+        {
+          "name": "Thickness",
+          "value": "2.5 mm"
+        },
+        {
+          "name": "Use",
+          "value": "Doors and joinery"
+        }
+      ]
+    },
+    {
+      "id": "RA-701",
+      "name": "Digital laser measure 40 m",
+      "category": "measuring",
+      "type": "measuring",
+      "detail": "Handheld laser meter for fast site take-offs.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Range",
+          "value": "0.05–40 m"
+        },
+        {
+          "name": "Accuracy",
+          "value": "±2 mm"
+        },
+        {
+          "name": "Functions",
+          "value": "Length / area / volume"
+        },
+        {
+          "name": "Battery",
+          "value": "2 × AAA"
+        }
+      ]
+    },
+    {
+      "id": "RA-702",
+      "name": "Spirit level 600 mm",
+      "category": "measuring",
+      "type": "measuring",
+      "detail": "Aluminium box level with three vials.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Length",
+          "value": "600 mm"
+        },
+        {
+          "name": "Vials",
+          "value": "3"
+        },
+        {
+          "name": "Accuracy",
+          "value": "0.5 mm/m"
+        },
+        {
+          "name": "Body",
+          "value": "Aluminium"
+        }
+      ]
+    },
+    {
+      "id": "RA-801",
+      "name": "Digital room thermostat",
+      "category": "hvac",
+      "type": "hvac",
+      "detail": "Wall-mounted thermostat for fan coil and split systems.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Type",
+          "value": "Digital"
+        },
+        {
+          "name": "Supply",
+          "value": "230 V"
+        },
+        {
+          "name": "Modes",
+          "value": "Heat / cool"
+        },
+        {
+          "name": "Mounting",
+          "value": "Wall"
+        }
+      ]
+    },
+    {
+      "id": "RA-802",
+      "name": "Copper line set, split AC",
+      "category": "hvac",
+      "type": "hvac",
+      "detail": "Insulated copper pair for split-unit installations.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Sizes",
+          "value": "1/4\" + 3/8\""
+        },
+        {
+          "name": "Length",
+          "value": "5 m"
+        },
+        {
+          "name": "Insulation",
+          "value": "Included"
+        },
+        {
+          "name": "Use",
+          "value": "Split AC installations"
+        }
+      ]
+    },
+    {
+      "id": "RA-901",
+      "name": "Interior emulsion 20 L",
+      "category": "paints",
+      "type": "paints",
+      "detail": "Low-odour matt emulsion for interior walls and ceilings.",
+      "image": "",
+      "specs": [
+        {
+          "name": "Type",
+          "value": "Interior matt emulsion"
+        },
+        {
+          "name": "Size",
+          "value": "20 L"
+        },
+        {
+          "name": "Coverage",
+          "value": "10–12 m²/L"
+        },
+        {
+          "name": "Base",
+          "value": "Water-based"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "icon": "Package",
+      "title": "Sourcing & specification",
+      "text": "We match the grade, size and finish to the job — and offer alternatives only when they genuinely fit."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Compliance documentation",
+      "text": "Product compliance and test documentation can be provided on request for specified items."
+    },
+    {
+      "icon": "Boxes",
+      "title": "Bulk procurement",
+      "text": "Volume pricing and staged supply for projects with repeat or long-run demand."
+    },
+    {
+      "icon": "Truck",
+      "title": "UAE-wide delivery",
+      "text": "Scheduled deliveries from Al Quoz to sites across the Emirates."
+    },
+    {
+      "icon": "Thermometer",
+      "title": "HVAC & controls",
+      "text": "Thermostats, line sets and components for split and fan-coil systems."
+    },
+    {
+      "icon": "Headphones",
+      "title": "Trade support",
+      "text": "A team that answers on stock, lead times and substitutions."
+    }
+  ]
+}
