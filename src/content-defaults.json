@@ -3,8 +3,8 @@
     "logo": "/royalapex-web.png",
     "logoAlt": "Royal Apex Building Materials Trading LLC",
     "favicon": "/favicon.svg",
-    "hero": "",
-    "heroAlt": ""
+    "hero": "/hero-materials.gif",
+    "heroAlt": "Construction worker using a jackhammer to break up concrete"
   },
   "contact": {
     "whatsapp": "971552221642",
@@ -138,17 +138,14 @@
       "a-million-satisfied-customers": "A million satisfied customers.",
       "partnerships-that-last": "Partnerships that last.",
       "stocked-specified-delivered": "STOCKED, SPECIFIED, DELIVERED",
-      "assembling-your-vision": "Assembling your vision",
       "trade-grade-products": "Trade-grade products",
       "sourced-for-the-job-at-hand": "Sourced for the job at hand",
       "quality-without-compromise": "Quality. Without compromise.",
       "built-to-meet-your-standards": "Built to meet your standards",
       "ra-trade-supply-series-001": "RA / TRADE SUPPLY SERIES 001",
-      "move-to-explore": "MOVE TO EXPLORE",
       "scroll-to-discover": "SCROLL TO DISCOVER",
       "supplying-ambition-delivering-possibility": "SUPPLYING AMBITION. DELIVERING POSSIBILITY.",
-      "25-1384-n-55-2356-e": "25.1384° N · 55.2356° E",
-      "steel-scene-label": "Interactive floating steel beam assembly"
+      "25-1384-n-55-2356-e": "25.1384° N · 55.2356° E"
     },
     "metrics": {
       "royal-apex-at-a-glance": "Royal Apex at a glance",

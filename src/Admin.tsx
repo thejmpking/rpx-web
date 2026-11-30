@@ -161,7 +161,7 @@ function ContentSection({section, editor}: {section: string, editor: Editor}) {
       {field(['media', 'logo'], 'Logo URL')}
       {field(['media', 'logoAlt'], 'Logo description')}
       {field(['media', 'favicon'], 'Browser icon URL')}
-      {field(['media', 'hero'], 'Homepage hero image URL', {help: 'Leave blank to show the 3D illustration.'})}
+      {field(['media', 'hero'], 'Homepage hero image URL', {help: 'Leave blank to restore the default hero animation.'})}
       {field(['media', 'heroAlt'], 'Hero image description')}
     </div>
   </Card>

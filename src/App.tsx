@@ -1,24 +1,36 @@
-import { Component, Suspense, lazy, useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { ReactNode, PointerEvent, MouseEvent as ReactMouseEvent } from 'react'
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion'
 import Lenis from 'lenis'
 import './styles.css'
-import { ArrowUpRight, ArrowRight, Plus, X, Check, ChevronRight, ChevronLeft, Menu, MapPin, ShieldCheck, Truck, Headphones, Layers3, Drill, Hammer, Bolt, Boxes, Blocks, Ruler, Thermometer, PaintBucket, Package, Download, Minus, MessageCircle, MoveUpRight, Box, Rotate3D, Phone, ShoppingCart, ReceiptText, Navigation, TriangleAlert, LifeBuoy } from 'lucide-react'
+import { ArrowUpRight, ArrowRight, Plus, X, Check, ChevronRight, ChevronLeft, Menu, MapPin, ShieldCheck, Truck, Headphones, Layers3, Drill, Hammer, Bolt, Boxes, Blocks, Ruler, Thermometer, PaintBucket, Package, Download, Minus, MessageCircle, MoveUpRight, Box, Pause, Play, Phone, ShoppingCart, ReceiptText, Navigation, TriangleAlert, LifeBuoy } from 'lucide-react'
 
+import { defaultContent } from './content'
 import type { Content, Page, Product } from './content'
 
-const Scene = lazy(() => import('./Scene'))
 const PAGE_PATHS: Record<Page, string> = {home: '/', products: '/products', about: '/about', expertise: '/expertise', contact: '/contact'}
 function pageFromLocation(): Page {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
   return (Object.keys(PAGE_PATHS) as Page[]).find(key => PAGE_PATHS[key] === path) ?? 'home'
 }
-class SceneBoundary extends Component<{children: ReactNode}, {failed: boolean}> {
-  state = {failed: false}
-  static getDerivedStateFromError() { return {failed: true} }
-  render() { return this.state.failed ? <div className="scene-fallback"><ProductArt type="hardware" /></div> : this.props.children }
-}
+function HeroMedia({media}: {media: Content['media']}) {
+  const [paused, setPaused] = useState(false)
+  const hero = media.hero || defaultContent.media.hero
+  const alt = media.hero ? media.heroAlt : defaultContent.media.heroAlt
+  const builtIn = hero === defaultContent.media.hero
+  const still = '/hero-materials.webp'
 
+  return <>
+    <picture className="hero-media">
+      {builtIn && <source media="(prefers-reduced-motion: reduce)" srcSet={still}/>}
+      <img className="hero-image" src={builtIn && paused ? still : hero} alt={alt} width={500} height={500}/>
+    </picture>
+    {builtIn && <button className="hero-animation-toggle" type="button"
+      aria-label={paused ? 'Play hero animation' : 'Pause hero animation'} onClick={() => setPaused(value => !value)}>
+      {paused ? <Play size={15}/> : <Pause size={15}/>}
+    </button>}
+  </>
+}
 function displayPhone(number: string) {
   return number.replace(/^\+?971(\d{1,2})(\d{3})(\d{4})$/, '0$1 $2 $3')
 }
@@ -227,10 +239,10 @@ export default function App({content}: {content: Content}) {
         <div className="hero-visual">
           <div className="orbital orbital-one"/><div className="orbital orbital-two"/>
           <div className="visual-label"><span className="live-dot"/>{' '}{copy.home["stocked-specified-delivered"]}</div>
-          {page === 'home' && <div className="scene"><>{media.hero ? <img className="hero-image" src={media.hero} alt={media.heroAlt}/> : <SceneBoundary><Suspense fallback={<div className="scene-loading"><Box size={32}/><span>{copy.home["assembling-your-vision"]}</span></div>}><Scene label={copy.home["steel-scene-label"]}/></Suspense></SceneBoundary>}</></div>}
+          {page === 'home' && <HeroMedia media={media}/>}
           <motion.div className="material-tag tag-one" initial={{opacity:0,x:15}} animate={{opacity:1,x:0}} transition={{delay:1}}><span className="tag-square"><Layers3 size={17}/></span><div>{copy.home["trade-grade-products"]}<small>{copy.home["sourced-for-the-job-at-hand"]}</small></div><span className="tag-dot"/></motion.div>
           <div className="material-tag tag-two"><span className="tag-square orange"><ShieldCheck size={17}/></span><div>{copy.home["quality-without-compromise"]}<small>{copy.home["built-to-meet-your-standards"]}</small></div></div>
-          <div className="visual-coordinate"><span>{copy.home["ra-trade-supply-series-001"]}</span><span><Rotate3D size={13}/>{' '}{copy.home["move-to-explore"]}</span></div>
+          <div className="visual-coordinate">{copy.home["ra-trade-supply-series-001"]}</div>
         </div>
         <div className="hero-bottom"><a href="#categories" className="scroll-hint"><span>↓</span>{' '}{copy.home["scroll-to-discover"]}</a><span>{copy.home["supplying-ambition-delivering-possibility"]}</span><span>{copy.home["25-1384-n-55-2356-e"]}</span></div>
       </section>
